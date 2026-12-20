@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hartleigh &amp; Vane — Bespoke kitchens, hand-built cabinetry, book-matched stone, and unlacquered brass fitted in five days.">
+  <title>Hartleigh &amp; Vane — Bespoke Kitchens, Made &amp; Fitted</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#craft">Skip sequence</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Hartleigh &amp; Vane home">
+        <span class="brand-name">Hartleigh &amp; Vane</span>
+        <span class="brand-sub">BESPOKE KITCHENS</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#craft">CRAFT</a>
+        <a href="#process">PROCESS</a>
+        <a href="#work">WORK</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="openFilmBtn" aria-label="Watch full kitchen build film" title="Watch full build film">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="6 4 20 12 6 20 6 4"/>
+          </svg>
+        </button>
+
+        <button type="button" class="quote-btn" id="openQuoteBtn">GET A QUOTE</button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#craft">CRAFT</a>
+      <a href="#process">PROCESS</a>
+      <a href="#work">WORK</a>
+      <button type="button" class="quote-btn mobile-quote-trigger">GET A QUOTE</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Sticky Scroll-Assembled Kitchen Stage -->
+    <section class="hero-sequence" id="heroSequence" aria-label="Scroll to fit the kitchen sequence">
+      <div class="hero-stage is-intro" id="heroStage">
+        <div class="hero-media">
+          <img
+            src="assets/frames/frame_0001.webp"
+            alt="Sunlit architectural kitchen shell ready for bespoke cabinetry installation"
+            class="hero-poster"
+            id="heroPoster"
+            width="1280"
+            height="720"
+            decoding="sync"
+          >
+          <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+          <div class="hero-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero-overlay">
+          <!-- Stage 0: Centered Intro -->
+          <article class="stage-beat stage-beat--center is-active" data-beat="0">
+            <span class="beat-kicker">BESPOKE KITCHENS · EST. 1987</span>
+            <h1 class="beat-title beat-title--center">Scroll to fit<br>the kitchen</h1>
+            <p class="beat-copy beat-copy--center">Hand-built cabinetry, book-matched stone and brass that will outlive the house — fitted in five days.</p>
+          </article>
+
+          <!-- Stage 1: Lower-Left Cabinetry -->
+          <article class="stage-beat stage-beat--left" data-beat="1">
+            <span class="beat-kicker">01 — CABINETRY</span>
+            <h2 class="beat-title">Scribed to the wall</h2>
+            <p class="beat-copy">Forest-green shaker fronts, hand-sprayed in our workshop and scribed to walls that aren't quite straight.</p>
+          </article>
+
+          <!-- Stage 2: Lower-Left Stone -->
+          <article class="stage-beat stage-beat--left" data-beat="2">
+            <span class="beat-kicker">02 — THE STONE</span>
+            <h2 class="beat-title">One slab, folded</h2>
+            <p class="beat-copy">Book-matched marble falls over the island edge — cut wet, polished twice, landed by four men.</p>
+          </article>
+
+          <!-- Stage 3: Lower-Left Brass & Light -->
+          <article class="stage-beat stage-beat--left" data-beat="3">
+            <span class="beat-kicker">03 — BRASS &amp; LIGHT</span>
+            <h2 class="beat-title">Warmed by degrees</h2>
+            <p class="beat-copy">Unlacquered brass and hand-blown pendants — left to age, wired to dim.</p>
+          </article>
+
+          <!-- Stage 4: Lower-Right Finished Room -->
+          <article class="stage-beat stage-beat--right" data-beat="4">
+            <span class="beat-kicker">THE FINISHED ROOM</span>
+            <h2 class="beat-title">Supper at eight</h2>
+            <button type="button" class="sage-cta" id="heroStartBtn">START YOUR KITCHEN →</button>
+          </article>
+        </div>
+
+        <span class="scroll-cue" id="scrollCue" aria-hidden="true">SCROLL</span>
+      </div>
+    </section>
+
+    <!-- Reduced motion fallback -->
+    <section class="reduced-motion-summary" aria-label="Sequence summary">
+      <div class="container">
+        <div class="reduced-grid">
+          <div><h3>01 — Scribed to the wall</h3><p>Forest-green shaker cabinetry built at our bench and scribed flush to historic plaster.</p></div>
+          <div><h3>02 — One slab, folded</h3><p>Book-matched Calacatta marble mitered across the central island and splashback.</p></div>
+          <div><h3>03 — Warmed by degrees</h3><p>Unlacquered brass hardware and hand-blown glass pendants wired on dimmers.</p></div>
+          <div><h3>04 — Supper at eight</h3><p>Commissioned, built, and fitted start-to-finish in five days.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Framed Dark Manifesto & Stats Section (Matches Reference Release Band) -->
+    <section class="craft-section" id="craft">
+      <div class="container">
+        <div class="panel panel--headline">
+          <p class="panel-kicker">THE HARTLEIGH &amp; VANE WAY</p>
+          <h2 class="manifesto-title">A kitchen is furniture — <span class="accent-terracotta">built once,</span> built properly.</h2>
+        </div>
+
+        <div class="manifesto-bento">
+          <div class="panel panel--photo">
+            <img src="assets/frames/frame_0235.webp" alt="Finished bespoke forest-green shaker kitchen with marble island and warm brass pendants" loading="lazy">
+          </div>
+
+          <div class="manifesto-right">
+            <div class="panel panel--prose">
+              <p>We make one kitchen at a time. Cabinets built and sprayed at our own bench, stone templated by laser and matched by eye, and a fitting crew that has been with us for a decade. No flat-pack carcasses, no subcontractors — just joinery, stone and brass, done properly.</p>
+            </div>
+
+            <div class="stats-row">
+              <div class="panel panel--stat">
+                <strong>38</strong>
+                <span>YEARS AT THE BENCH</span>
+              </div>
+              <div class="panel panel--stat">
+                <strong>900+</strong>
+                <span>KITCHENS MADE</span>
+              </div>
+              <div class="panel panel--stat">
+                <strong>5-day</strong>
+                <span>FIT, START TO FINISH</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="panel-kicker">THE PROCESS</p>
+            <h2 class="section-title">From bare plaster to supper at eight.</h2>
+          </div>
+          <a href="#top" class="text-link" id="replayScrollBtn">REPLAY ROOM FIT ↑</a>
+        </div>
+
+        <div class="process-grid">
+          <button type="button" class="panel process-card" data-jump="0.00">
+            <span class="step-label">DAY 00 · SURVEY</span>
+            <h3>Laser-scribed room</h3>
+            <p>We map every millimeter of wall plumb, timber joist, and morning light before cutting a single dovetail.</p>
+          </button>
+
+          <button type="button" class="panel process-card" data-jump="0.35">
+            <span class="step-label">DAY 01–02 · JOINERY</span>
+            <h3>Bench-made cabinetry</h3>
+            <p>Solid ash carcasses and tulipwood shaker doors fitted seamlessly against uneven period walls.</p>
+          </button>
+
+          <button type="button" class="panel process-card" data-jump="0.60">
+            <span class="step-label">DAY 03–04 · STONE</span>
+            <h3>Wet-cut book-matched slab</h3>
+            <p>Vein-continuous stone islands, recessed brass bridges, and splashbacks landed in one coordinated lift.</p>
+          </button>
+
+          <button type="button" class="panel process-card" data-jump="0.97">
+            <span class="step-label">DAY 05 · HANDOVER</span>
+            <h3>Wired, oiled, and ready</h3>
+            <p>Hand-blown glass pendants dimmed, hinges balanced, and the table cleared before five o'clock.</p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work Section -->
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="panel-kicker">SELECTED WORK</p>
+            <h2 class="section-title">Three rooms, built to outlive the house.</h2>
+          </div>
+          <button type="button" class="quote-btn" id="workQuoteBtn">REQUEST A DOSSIER</button>
+        </div>
+
+        <div class="work-grid">
+          <article class="panel work-card">
+            <div class="work-media">
+              <img src="assets/frames/frame_0235.webp" alt="Forest green shaker island kitchen with warm brass pendants" loading="lazy">
+            </div>
+            <div class="work-body">
+              <span class="step-label">HAMPSTEAD · 2025</span>
+              <h3>Pond Street Terrace</h3>
+              <p>Forest-green shaker cabinetry, book-matched Calacatta Viola, and three mouth-blown amber pendants.</p>
+            </div>
+          </article>
+
+          <article class="panel work-card">
+            <div class="work-media">
+              <img src="assets/frames/frame_0145.webp" alt="Cabinetry fitted cleanly against architectural wall" loading="lazy">
+            </div>
+            <div class="work-body">
+              <span class="step-label">COTSWOLDS · 2025</span>
+              <h3>Burford Millhouse</h3>
+              <p>Scribed pantry wall, wide oak plank flooring, and unlacquered brass latch hardware.</p>
+            </div>
+          </article>
+
+          <article class="panel work-card">
+            <div class="work-media">
+              <img src="assets/frames/frame_0085.webp" alt="Bespoke forest green cabinetry fitted into sunlit Georgian room" loading="lazy">
+            </div>
+            <div class="work-body">
+              <span class="step-label">BATH · 2024</span>
+              <h3>Lansdown Crescent</h3>
+              <p>Restored Georgian kitchen shell fitted with bespoke island joinery and concealed extraction hood.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio Consultation Banner -->
+    <section class="section consult-section" id="quote">
+      <div class="container">
+        <div class="panel consult-card">
+          <div>
+            <p class="panel-kicker">COMMISSION A KITCHEN</p>
+            <h2 class="section-title">Three build slots per month.</h2>
+            <p class="consult-copy">Share your floorplan or approximate room dimensions. Our senior joiner replies within two working days with timber samples and a provisional schedule.</p>
+          </div>
+
+          <form class="consult-form" id="inlineQuoteForm">
+            <input type="text" id="inlineName" name="name" placeholder="Your name" required>
+            <input type="email" id="inlineEmail" name="email" placeholder="you@example.com" required>
+            <select id="inlineFinish" name="finish" aria-label="Preferred joinery finish">
+              <option value="Forest Green Shaker">Forest Green Shaker &amp; Marble</option>
+              <option value="Fumed English Oak">Fumed English Oak &amp; Limestone</option>
+              <option value="Chalk Painted Ash">Chalk Painted Ash &amp; Brass</option>
+            </select>
+            <button type="submit" class="sage-cta">ARRANGE A VISIT →</button>
+            <p class="form-status" id="inlineFormStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="brand-name">Hartleigh &amp; Vane</span>
+        <p class="footer-note">Bespoke kitchens, made &amp; fitted since 1987. Room-fit sequence generated in Google Flow (Omni 1.2 Flash).</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#craft">Craft</a>
+        <a href="#process">Process</a>
+        <a href="#work">Work</a>
+        <a href="#quote">Quote</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Watch Full Film Modal -->
+  <div class="modal-backdrop" id="filmModal" hidden>
+    <div class="modal-panel modal-panel--wide" role="dialog" aria-modal="true" aria-labelledby="filmModalTitle">
+      <div class="modal-head">
+        <h2 id="filmModalTitle">Hartleigh &amp; Vane — Room Assembly Film</h2>
+        <button type="button" class="icon-btn" id="closeFilmBtn" aria-label="Close film">&times;</button>
+      </div>
+      <video id="buildFilmVideo" controls playsinline preload="metadata" poster="assets/frames/frame_0001.webp">
+        <source src="assets/kitchen-assembly-omni.mp4" type="video/mp4">
+      </video>
+      <div class="modal-chapters">
+        <button type="button" class="chapter-btn" data-jump="0.00">00 · Empty Room</button>
+        <button type="button" class="chapter-btn" data-jump="0.35">01 · Scribed Cabinetry</button>
+        <button type="button" class="chapter-btn" data-jump="0.60">02 · Book-Matched Stone</button>
+        <button type="button" class="chapter-btn" data-jump="0.80">03 · Brass &amp; Pendants</button>
+        <button type="button" class="chapter-btn" data-jump="0.97">04 · Supper at Eight</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Get a Quote Modal -->
+  <div class="modal-backdrop" id="quoteModal" hidden>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+      <div class="modal-head">
+        <h2 id="quoteModalTitle">Start Your Kitchen</h2>
+        <button type="button" class="icon-btn" id="closeQuoteBtn" aria-label="Close quote dialog">&times;</button>
+      </div>
+      <form class="consult-form" id="modalQuoteForm">
+        <label class="field-label">Name
+          <input type="text" id="modalName" required placeholder="Your full name">
+        </label>
+        <label class="field-label">Email
+          <input type="email" id="modalEmail" required placeholder="you@example.com">
+        </label>
+        <label class="field-label">Room Dimensions &amp; Timeline
+          <textarea id="modalNotes" rows="3" placeholder="e.g. 5.5m × 4.2m Victorian terrace, targeting autumn fit"></textarea>
+        </label>
+        <button type="submit" class="sage-cta sage-cta--full">REQUEST DESIGN CONSULTATION →</button>
+        <p class="form-status" id="modalFormStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
